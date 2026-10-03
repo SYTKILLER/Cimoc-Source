@@ -1,7 +1,8 @@
 {
-  "version": "20260917",
+  "version": "20261003",
   "pinned": [
-    "BAOZIMH"
+    "BAOZIMH",
+    "GUAZIMH"
   ],
   "BAOZIMH": {
     "baseUrl": "https://cn.bzmanga.com",
@@ -14,10 +15,11 @@
     "REQ_DOMAINS": "[['-rsa1-usla.baozicdn.com',1500,30],['-dpa1-cnhk.baozicdn.com',1000,15],['-ogsm1-uspho.baozicdn.com',1500,30],['-mha1-nlams.baozicdn.com',1500,30],['.baozicdn.com',2000,20],['.baozimh.com',2000,20]]",
     "searchInfoList": "div.pure-g.classify-items > div",
     "searchInfoCid": "a:eq(0)",
-    "searchInfoTitle": "a:eq(0)",
+    "searchInfoTitle": "h3",
     "searchInfoCover": "a:eq(0) > amp-img:eq(0)",
     "searchInfoAuthor": "small",
     "searchInfoUpdate": "",
+    "searchRanked": "true",
     "parseInfoTitle": "h1.comics-detail__title",
     "parseInfoCover": "div.l-content > div > div > amp-img",
     "parseInfoIntro": "div.comics-detail__info > p",
@@ -32,5 +34,28 @@
     "parseChapterPath": "a",
     "parseChapterTitle": "span",
     "parseCategoryPath": "/classify?type=%s&region=%s&state=%s&filter=%s"
+  },
+  "HAOMAN6": {
+    "baseUrl": "https://www.manben.com",
+    "search": "/search?title=%s&language=1&f=2",
+    "searchInfoList": "div.mainSearch div.item",
+    "searchInfoCid": "a",
+    "searchInfoTitle": "p.title > a",
+    "searchInfoCover": "div.book > img",
+    "searchInfoAuthor": "",
+    "searchInfoUpdate": "",
+    "parseInfoTitle": "div.comicInfo > div.info > p.title",
+    "parseInfoCover": "div.comicInfo > div.cover > div.img > img",
+    "parseInfoIntro": "div.comicInfo p.content",
+    "parseInfoAuthor": "div.comicInfo span.l > a",
+    "parseInfoUpdate": "",
+    "parseInfoStatus": "",
+    "parseChapterList1": "div#chapterlistload > div.list > a",
+    "parseChapterPath": "",
+    "parseChapterTitle": "",
+    "parseImageList": "",
+    "parseImageUrl": "",
+    "chapterReverse": "true",
+    "parser": "dm5-fun"
   }
 }
