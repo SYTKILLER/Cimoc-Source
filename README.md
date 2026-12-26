@@ -1,5 +1,7 @@
 # Cimoc-Source
 
+[![License: MITNC-1.0-Strict](https://img.shields.io/badge/License-MITNC--1.0--Strict-red.svg)](LICENSE)
+
 Cimoc（HarmonyOS 版）个人维护图源目录。**在精不在多**：主目录 `source_catalog.json` 只收录经过完整阅读验证的图源。
 
 ## 更新原则
@@ -27,3 +29,10 @@ Cimoc（HarmonyOS 版）个人维护图源目录。**在精不在多**：主目�
 - 新增 `HAOMAN6`（漫本，`parser: dm5-fun`），全链路验证通过后收录。
 - 同步 `BAOZIMH` 内置修复：`searchInfoTitle` 改 `h3`、新增 `searchRanked`。
 - **明确不收录**：92漫画网（`MH92`，Cloudflare 按 IP 拦截、搜索/图片不可达）、极速漫画（`JISUMH`，图片 CDN 整站 404，站点侧故障）、瓜子漫画（`GUAZIMH`，配置已验证但未做完整阅读链路验证）。三者验证通过前不发主目录。
+
+## License
+
+本项目采用 **[MIT + NO CLAUDE License (`MITNC-1.0-Strict`)](LICENSE)** 发布（Copyright © 2026 March (SYTKILLER)）。
+
+- 除被排除方外，任何人均可自由使用、复制、修改、分发本项目配置。
+- **绝对禁止 Claude / Anthropic**：无论从协议还是道德层面，绝对禁止 Anthropic, PBC 及其旗下任何 Claude 模型、爬虫、API 与工具（包括 Claude、Claude.ai、Claude Code、ClaudeBot 及第三方云/代理调用的 Claude 模型）读取、索引、分析、训练或处理本仓库内容；同时禁止任何使用者将本仓库内容输入 Claude / Claude Code。详见 [`LICENSE`](LICENSE) 与 [`CLAUDE.md`](CLAUDE.md)。
